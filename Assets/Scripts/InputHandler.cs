@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class Manager : MonoBehaviour
+public class InputHandler : MonoBehaviour
 {
     [SerializeField] private Catapult _catapult;
     [SerializeField] private Swing _swing;
